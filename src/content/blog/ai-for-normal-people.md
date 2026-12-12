@@ -68,7 +68,7 @@ Some assistants can now buy things for you. That's where trust comes in. Another
 
 I look like a crazy person, because I talk to my agents all day. About 90% of my communication with my assistant is voice. I send a voice note, it replies with a voice note. Even the regular Claude app on your phone has voice mode: you talk, it figures out when you're done, it answers out loud.
 
-It's an absolute game changer for usability. Try it while you're driving.
+Voice made the assistant far easier to use for me. Try it while you're driving.
 
 ## Is AI coming for my job?
 
