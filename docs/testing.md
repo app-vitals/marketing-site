@@ -3,9 +3,9 @@
 ## The test layer
 
 This is a static Astro site (no SSR, no server-side app code, no backend) —
-there is no unit or integration test layer, and none is needed. The only
-test layer is a **Playwright smoke suite** in `tests/`, run against a built
-preview of the site:
+there is no integration test layer. The site itself is tested by a
+**Playwright smoke suite** in `tests/`, run against a built preview (the one
+unit test, for the IndexNow script, is covered under "Running tests"):
 
 - `tests/home.spec.ts` — the home page returns 200 and renders the expected
   hero heading.
@@ -48,6 +48,17 @@ Playwright before), install the browser binary first:
 ```bash
 npx playwright install --with-deps chromium
 ```
+
+The IndexNow submitter has its own unit test, which `npm test` does not run:
+
+```bash
+npm run test:indexnow
+```
+
+This runs `node scripts/indexnow.test.mjs`, which checks sitemap URL
+extraction and payload building in `scripts/indexnow.mjs` with plain
+`node:assert`. In CI it runs from `.github/workflows/indexnow.yml` on pushes
+to `main`, not on PRs.
 
 ## The `fixtures.ts` network-stubbing convention
 
